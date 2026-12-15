@@ -9,3 +9,5 @@ Informe de **1 a 2 páginas** con estas secciones:
 
 ## Entrega
 Subí a esta carpeta **únicamente** el archivo `informe.docx`.
+
+commit: etapa 3: informe
